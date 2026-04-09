@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: satoshi-l;
+    src: url(./assets/fonts/Satoshi-Light.otf);
+}
+@font-face {
+    font-family: satoshi-m;
+    src: url(./assets/fonts/Satoshi-Medium.otf);
+}
+
+.satoshi-l{
+    font-family: satoshi-l;
+}
+.satoshi-m{
+    font-family: satoshi-m;
+}
